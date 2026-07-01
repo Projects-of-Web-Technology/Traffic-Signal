@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title>Traffic Signal </title>
+    </head>
+    <body align="center">
+        <h1 style="align-items: center;font-size: 40px;"><u>Traffic Signal</u></h1>
+        <script>
+            let canvas = document.createElement("canvas");
+            canvas.width = 200;
+            canvas.height=400;
+            canvas.style.color = "Black";
+            canvas.style.border="20px solid Black";
+            document.body.appendChild(canvas);
+
+            let ctx = canvas.getContext("2d");
+            ctx.fillRect(50,20,100,250);
+            ctx.stroke();
+            
+            let ctx1 = canvas.getContext("2d");
+            ctx1.beginPath();
+            ctx1.arc(100,70,30,0,2*Math.PI);
+            ctx1.stroke();
+            ctx1.fillStyle = "Red";
+            ctx1.fill();
+            let ctx2 = canvas.getContext("2d");
+            ctx2.beginPath();
+            ctx2.arc(100,145,30,0,2*Math.PI);
+            ctx2.stroke();
+            ctx2.fillStyle = "Yellow";
+            ctx2.fill();
+            let ctx3 = canvas.getContext("2d");
+            ctx3.beginPath();
+            ctx3.arc(100,220,30,0,2*Math.PI);
+            ctx3.stroke();
+            ctx3.fillStyle = "Green";
+            ctx3.fill();
+            
+        </script>
+    </body>
+</html>
